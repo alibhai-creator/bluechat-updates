@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797893717548,
+  "updatedAt": 1797894660829,
   "source": "online",
-  "versionCode": 7,
-  "versionName": "3.0",
+  "versionCode": 8,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.0: ab internet par bhi chat! Username banao, dost add karo, duniya mein kahin se bhi message karo 💙",
+  "notes": "BlueChat 3.1: new clean light design, all English, faster updates.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
@@ -20,6 +20,6 @@
   },
   "maintenance": {
     "on": false,
-    "text": "BlueChat kuch dair ke liye band hai. Update ho raha hai, jald wapis aayenge 💙"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   }
 }
