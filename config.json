@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797895976600,
+  "updatedAt": 1797897357604,
   "source": "online",
-  "versionCode": 9,
-  "versionName": "3.2",
+  "versionCode": 10,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.2: clean new design, easy chat.",
+  "notes": "BlueChat 3.3: faster chat, reliable online status, and update fixes.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
