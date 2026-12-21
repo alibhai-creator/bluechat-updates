@@ -1,12 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "2.1",
+  "updatedAt": 1797890771035,
+  "source": "online",
+  "versionCode": 4,
+  "versionName": "2.2",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat Advance v2.1: maintenance screen behtar, photo, voice note, saved chats.",
+  "notes": "BlueChat v2.2: Panel ka message aur maintenance ab theek kaam karega. Photo, voice note, saved chats.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
-    "id": "welcome-1",
+    "id": "welcome-2",
     "title": "",
     "text": "",
     "popup": true
