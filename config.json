@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797890771035,
+  "updatedAt": 1797891524869,
   "source": "online",
-  "versionCode": 4,
-  "versionName": "2.2",
+  "versionCode": 5,
+  "versionName": "2.3",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat v2.2: Panel ka message aur maintenance ab theek kaam karega. Photo, voice note, saved chats.",
+  "notes": "BlueChat v2.3: choti behtari aur safai. Photo, voice note aur saved chats Bluetooth par.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
