@@ -1,0 +1,23 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
+  "notes": "BlueChat Advance: photo, voice note, saved chats, profile.",
+  "appName": "BlueChat",
+  "welcome": "",
+  "message": {
+    "id": "welcome-1",
+    "title": "",
+    "text": "",
+    "popup": true
+  },
+  "features": {
+    "photo": true,
+    "voice": true,
+    "emoji": true
+  },
+  "maintenance": {
+    "on": false,
+    "text": ""
+  }
+}
