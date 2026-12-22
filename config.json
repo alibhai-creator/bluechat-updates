@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797898166420,
+  "updatedAt": 1797899178399,
   "source": "online",
-  "versionCode": 11,
-  "versionName": "3.4",
+  "versionCode": 12,
+  "versionName": "3.5",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.4: WhatsApp-style notifications with sound, voice fix, reactions, reply, dark mode, pin/archive/mute/block, offline sending, one account per phone.",
+  "notes": "BlueChat 3.5: group chat is here! Create groups, add friends, and delete chats right from the list — swipe, hold, or select many at once.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
