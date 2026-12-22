@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.15: Last seen privacy. Open Profile and turn on Hide last seen - friends will no longer see when you are online or when you were last seen. Turn it off any time to show it again.",
+  "notes": "BlueChat 3.16: Draft messages. Start typing, leave the chat, and your half-written message is saved on your phone - open the chat again and it is right there. Chats with a draft show Draft in red in your chat list. Works in friend chats and groups.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797913505581,
+  "updatedAt": 1797924376240,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 22,
-  "versionName": "3.15"
+  "versionCode": 23,
+  "versionName": "3.16"
 }
