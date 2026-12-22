@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.22: Share my username is here. Open Profile to copy your username or share an invite so friends can add you easily.",
+  "notes": "BlueChat 3.23: Hide notification text is here. Turn it on in Profile and notifications will only say New message, so your chat text stays private on the lock screen.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797932773198,
+  "updatedAt": 1797934599808,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 29,
-  "versionName": "3.22"
+  "versionCode": 30,
+  "versionName": "3.23"
 }
