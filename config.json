@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.12: Export chat. Open any chat or group, tap the menu and choose Export chat to save or share a text copy of the conversation as a backup.",
+  "notes": "BlueChat 3.13: Edit message. Hold your own text message and tap Edit to fix it — the new text appears for everyone with an edited label.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797907647015,
+  "updatedAt": 1797909518469,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 19,
-  "versionName": "3.12"
+  "versionCode": 20,
+  "versionName": "3.13"
 }
