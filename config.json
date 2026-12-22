@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.21: Group @mentions are here. Type @ in a group to pick a member, and mentions now stand out in bold in messages.",
+  "notes": "BlueChat 3.22: Share my username is here. Open Profile to copy your username or share an invite so friends can add you easily.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797931236345,
+  "updatedAt": 1797932773198,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 28,
-  "versionName": "3.21"
+  "versionCode": 29,
+  "versionName": "3.22"
 }
