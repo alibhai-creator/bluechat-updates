@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.25: Enter key sends is here. Turn it on in Profile and pressing Enter on your keyboard will send your message right away.",
+  "notes": "BlueChat 3.26: Fresh WhatsApp-style look is here \u2014 clean chat list, green message bubbles, Groups tab and chat sounds for sending, receiving and voice recording. Turn sounds on or off in Profile.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797938296643,
+  "updatedAt": 1797939757459,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 32,
-  "versionName": "3.25"
+  "versionCode": 33,
+  "versionName": "3.26"
 }
