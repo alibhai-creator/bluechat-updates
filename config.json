@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797899178399,
+  "updatedAt": 1797900561522,
   "source": "online",
-  "versionCode": 12,
-  "versionName": "3.5",
+  "versionCode": 13,
+  "versionName": "3.6",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.5: group chat is here! Create groups, add friends, and delete chats right from the list — swipe, hold, or select many at once.",
+  "notes": "BlueChat 3.6: starred messages are here! Hold any message and tap Star, then find them in Profile. Plus small speed and stability fixes.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
