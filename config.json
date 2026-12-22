@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.18: Unread filter. Tap Unread at the top of Chats to see only chats you have not read yet, with the unread count on the button. Tap All to see every chat again.",
+  "notes": "BlueChat 3.19: Bug fix. Accounts without a profile photo or display name no longer show the word null, and older accounts now link to their phone correctly when they log in.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797927423321,
+  "updatedAt": 1797927961623,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 25,
-  "versionName": "3.18"
+  "versionCode": 26,
+  "versionName": "3.19"
 }
