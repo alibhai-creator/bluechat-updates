@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.20: Links in messages are now tappable. Web links (https:// or www.) open with one tap in friend, group and Nearby chats.",
+  "notes": "BlueChat 3.21: Group @mentions are here. Type @ in a group to pick a member, and mentions now stand out in bold in messages.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797929220803,
+  "updatedAt": 1797931236345,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 27,
-  "versionName": "3.20"
+  "versionCode": 28,
+  "versionName": "3.21"
 }
