@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.14: Scheduled messages. Type a message, open the menu, tap Schedule message and pick a time - it sends by itself at that time while BlueChat is running; if the app was off, it sends when you open it. Works in chats and groups, and you can view or cancel scheduled messages.",
+  "notes": "BlueChat 3.15: Last seen privacy. Open Profile and turn on Hide last seen - friends will no longer see when you are online or when you were last seen. Turn it off any time to show it again.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797911706599,
+  "updatedAt": 1797913505581,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 21,
-  "versionName": "3.14"
+  "versionCode": 22,
+  "versionName": "3.15"
 }
