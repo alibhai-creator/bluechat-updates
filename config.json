@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797904110929,
+  "updatedAt": 1797906207583,
   "source": "online",
-  "versionCode": 17,
-  "versionName": "3.10",
+  "versionCode": 18,
+  "versionName": "3.11",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.10: message search. Open any chat or group, tap the menu and choose Search to find an old message by its words. Tap a result to jump to it in the chat.",
+  "notes": "BlueChat 3.11: App lock. Open Profile > App lock and set a 4-6 digit PIN. BlueChat will ask for it when the app opens and when you come back after a break. Keep the PIN safe, it cannot be recovered.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
