@@ -1,25 +1,25 @@
 {
-  "updatedAt": 1797906207583,
-  "source": "online",
-  "versionCode": 18,
-  "versionName": "3.11",
+  "notes": "BlueChat 3.12: Export chat. Open any chat or group, tap the menu and choose Export chat to save or share a text copy of the conversation as a backup.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.11: App lock. Open Profile > App lock and set a 4-6 digit PIN. BlueChat will ask for it when the app opens and when you come back after a break. Keep the PIN safe, it cannot be recovered.",
+  "source": "online",
   "appName": "BlueChat",
-  "welcome": "",
   "message": {
     "id": "",
-    "title": "",
     "text": "",
-    "popup": false
+    "popup": false,
+    "title": ""
   },
+  "welcome": "",
   "features": {
+    "emoji": true,
     "photo": true,
-    "voice": true,
-    "emoji": true
+    "voice": true
   },
+  "updatedAt": 1797907647015,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
-  }
+  },
+  "versionCode": 19,
+  "versionName": "3.12"
 }
