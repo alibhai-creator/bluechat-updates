@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.34: Call crash fixed properly \u2014 voice calls no longer load video parts, call starts safely in the background, and if a phone cannot run calls you will see a clear message instead of a crash.",
+  "notes": "BlueChat 3.35: Voice notes now stay in their right place in chat \u2014 a stuck sending voice will no longer stay pinned at the bottom while new messages appear above it. Call connection improved.",
   "apkUrl": "https://raw.githubusercontent.com/alibhai-creator/bluechat-updates/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,13 +15,13 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797946732375,
+  "updatedAt": 1797949844187,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 41,
-  "versionName": "3.34",
+  "versionCode": 42,
+  "versionName": "3.35",
   "apkSize": 8000977,
-  "apkMd5": "a9e29a02aa0b5da444ed31db0dd0958f"
+  "apkMd5": "9943e473e8e896e0f4c7e9ff59becb42"
 }
