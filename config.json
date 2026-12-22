@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.37: Pin a message in any chat, voice notes get +10s skip, stronger app lock, safer group leave and chat delete, voice and big-file fixes, and notifications clear when you open the chat.",
+  "notes": "BlueChat 3.38: New attach menu with Gallery, Camera, Location, Contact, Document, Poll and Event. Group photo sending fixed and stronger.",
   "apkUrl": "https://raw.githubusercontent.com/alibhai-creator/bluechat-updates/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,13 +15,13 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797980380437,
+  "updatedAt": 1797982252989,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 44,
-  "versionName": "3.37",
-  "apkSize": 8246810,
-  "apkMd5": "d6f43f362a8bbc046626007fb2f17cdb"
+  "versionCode": 45,
+  "versionName": "3.38",
+  "apkSize": 8259098,
+  "apkMd5": "d5c262ca270702b4cb61ac6e3edad501"
 }
