@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.24: Clear cache is here. Open Profile > Clear cache to remove temporary files and free space. Your chats, photos and settings stay safe.",
+  "notes": "BlueChat 3.25: Enter key sends is here. Turn it on in Profile and pressing Enter on your keyboard will send your message right away.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797936476576,
+  "updatedAt": 1797938296643,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 31,
-  "versionName": "3.24"
+  "versionCode": 32,
+  "versionName": "3.25"
 }
