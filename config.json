@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.36: Call connects with Jarvis, call connection improved.",
+  "notes": "BlueChat 3.37: Pin a message in any chat, voice notes get +10s skip, stronger app lock, safer group leave and chat delete, voice and big-file fixes, and notifications clear when you open the chat.",
   "apkUrl": "https://raw.githubusercontent.com/alibhai-creator/bluechat-updates/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,13 +15,13 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797952367777,
+  "updatedAt": 1797980380437,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 43,
-  "versionName": "3.36",
-  "apkSize": 8238618,
-  "apkMd5": "676b81fa7b5a50b281160075f21412c5"
+  "versionCode": 44,
+  "versionName": "3.37",
+  "apkSize": 8246810,
+  "apkMd5": "d6f43f362a8bbc046626007fb2f17cdb"
 }
