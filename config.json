@@ -1,6 +1,6 @@
 {
-  "notes": "BlueChat 3.32: Call crash fixed \u2014 tapping voice or video call no longer closes the app. If a call cannot start you will see a clear message instead.",
-  "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
+  "notes": "BlueChat 3.33: Update system fixed \u2014 updates now download once with clear progress, resume on slow internet, and install safely. No more repeated update messages.",
+  "apkUrl": "https://raw.githubusercontent.com/alibhai-creator/bluechat-updates/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
   "message": {
@@ -15,11 +15,13 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797944850087,
+  "updatedAt": 1797946108878,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 39,
-  "versionName": "3.32"
+  "versionCode": 40,
+  "versionName": "3.33",
+  "apkSize": 8000977,
+  "apkMd5": "3b4a4028950173c4ac4999a123446f41"
 }
