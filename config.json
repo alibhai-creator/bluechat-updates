@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797902300723,
+  "updatedAt": 1797904110929,
   "source": "online",
-  "versionCode": 16,
-  "versionName": "3.9",
+  "versionCode": 17,
+  "versionName": "3.10",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.9: chat wallpaper. Go to Profile > Chat wallpaper and pick a colour - Soft Blue, Mint, Peach, Lavender, Rose or Sand. It applies to every chat and group, and dark mode gets deeper shades.",
+  "notes": "BlueChat 3.10: message search. Open any chat or group, tap the menu and choose Search to find an old message by its words. Tap a result to jump to it in the chat.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
