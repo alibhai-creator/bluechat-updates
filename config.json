@@ -1,17 +1,17 @@
 {
-  "updatedAt": 1797900561522,
+  "updatedAt": 1797901184513,
   "source": "online",
-  "versionCode": 13,
-  "versionName": "3.6",
+  "versionCode": 14,
+  "versionName": "3.7",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.6: starred messages are here! Hold any message and tap Star, then find them in Profile. Plus small speed and stability fixes.",
+  "notes": "BlueChat 3.7: forward any message to a friend or group (hold message, tap Forward). Voice notes now play by tapping anywhere on the voice bubble, and the stray 'null' text is fixed.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
-    "id": "welcome-2",
+    "id": "",
     "title": "",
     "text": "",
-    "popup": true
+    "popup": false
   },
   "features": {
     "photo": true,
