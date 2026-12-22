@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797901931013,
+  "updatedAt": 1797902300723,
   "source": "online",
-  "versionCode": 15,
-  "versionName": "3.8",
+  "versionCode": 16,
+  "versionName": "3.9",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.8: voice note speed control. Tap the 1x chip on any voice note to switch 1x / 1.5x / 2x. Your speed is remembered for every voice note.",
+  "notes": "BlueChat 3.9: chat wallpaper. Go to Profile > Chat wallpaper and pick a colour - Soft Blue, Mint, Peach, Lavender, Rose or Sand. It applies to every chat and group, and dark mode gets deeper shades.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
