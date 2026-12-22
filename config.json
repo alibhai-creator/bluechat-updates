@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.13: Edit message. Hold your own text message and tap Edit to fix it — the new text appears for everyone with an edited label.",
+  "notes": "BlueChat 3.14: Scheduled messages. Type a message, open the menu, tap Schedule message and pick a time - it sends by itself at that time while BlueChat is running; if the app was off, it sends when you open it. Works in chats and groups, and you can view or cancel scheduled messages.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797909518469,
+  "updatedAt": 1797911706599,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 20,
-  "versionName": "3.13"
+  "versionCode": 21,
+  "versionName": "3.14"
 }
