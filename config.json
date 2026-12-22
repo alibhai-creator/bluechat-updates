@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797901184513,
+  "updatedAt": 1797901931013,
   "source": "online",
-  "versionCode": 14,
-  "versionName": "3.7",
+  "versionCode": 15,
+  "versionName": "3.8",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.7: forward any message to a friend or group (hold message, tap Forward). Voice notes now play by tapping anywhere on the voice bubble, and the stray 'null' text is fixed.",
+  "notes": "BlueChat 3.8: voice note speed control. Tap the 1x chip on any voice note to switch 1x / 1.5x / 2x. Your speed is remembered for every voice note.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
