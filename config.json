@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.35: Voice notes now stay in their right place in chat \u2014 a stuck sending voice will no longer stay pinned at the bottom while new messages appear above it. Call connection improved.",
+  "notes": "BlueChat 3.36: Call connects with Jarvis, call connection improved.",
   "apkUrl": "https://raw.githubusercontent.com/alibhai-creator/bluechat-updates/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,13 +15,13 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797949844187,
+  "updatedAt": 1797952367777,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 42,
-  "versionName": "3.35",
-  "apkSize": 8000977,
-  "apkMd5": "9943e473e8e896e0f4c7e9ff59becb42"
+  "versionCode": 43,
+  "versionName": "3.36",
+  "apkSize": 8238618,
+  "apkMd5": "676b81fa7b5a50b281160075f21412c5"
 }
