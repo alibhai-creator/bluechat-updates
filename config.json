@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797897357604,
+  "updatedAt": 1797898166420,
   "source": "online",
-  "versionCode": 10,
-  "versionName": "3.3",
+  "versionCode": 11,
+  "versionName": "3.4",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
-  "notes": "BlueChat 3.3: faster chat, reliable online status, and update fixes.",
+  "notes": "BlueChat 3.4: WhatsApp-style notifications with sound, voice fix, reactions, reply, dark mode, pin/archive/mute/block, offline sending, one account per phone.",
   "appName": "BlueChat",
   "welcome": "",
   "message": {
