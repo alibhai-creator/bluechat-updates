@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.29: Voice and video calls are here! Tap the phone or camera icon in any chat to call your friend. WhatsApp-style call screen with ringing, mute, speaker and camera switch. Voice notes now show duration in replies too. Note: calls work best on Wi-Fi; the app must be open or in background to receive a call.",
+  "notes": "BlueChat 3.30: Crash fix \u2014 chats and the Family group open safely again, and this update is much smaller so it downloads easily. Voice and video calls included.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797942910655,
+  "updatedAt": 1797943851417,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 36,
-  "versionName": "3.29"
+  "versionCode": 37,
+  "versionName": "3.30"
 }
