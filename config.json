@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.28: Voice notes fixed with a fresh WhatsApp-style look \u2014 round play button, waveform and time in one line, sender photo, blue mic on heard voices, speed 1x/1.5x/2x on the bubble, locked recording with timer and easy cancel.",
+  "notes": "BlueChat 3.29: Voice and video calls are here! Tap the phone or camera icon in any chat to call your friend. WhatsApp-style call screen with ringing, mute, speaker and camera switch. Voice notes now show duration in replies too. Note: calls work best on Wi-Fi; the app must be open or in background to receive a call.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797942213889,
+  "updatedAt": 1797942910655,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 35,
-  "versionName": "3.28"
+  "versionCode": 36,
+  "versionName": "3.29"
 }
