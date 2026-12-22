@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.23: Hide notification text is here. Turn it on in Profile and notifications will only say New message, so your chat text stays private on the lock screen.",
+  "notes": "BlueChat 3.24: Clear cache is here. Open Profile > Clear cache to remove temporary files and free space. Your chats, photos and settings stay safe.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797934599808,
+  "updatedAt": 1797936476576,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
   },
-  "versionCode": 30,
-  "versionName": "3.23"
+  "versionCode": 31,
+  "versionName": "3.24"
 }
