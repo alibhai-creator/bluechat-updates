@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.16: Draft messages. Start typing, leave the chat, and your half-written message is saved on your phone - open the chat again and it is right there. Chats with a draft show Draft in red in your chat list. Works in friend chats and groups.",
+  "notes": "BlueChat 3.17: Chat text size. Open Profile and tap Chat text size to make message text Small, Default, Large or Extra large - easy to read for everyone. Works in friend chats, groups and Nearby chat.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797924376240,
+  "updatedAt": 1797925616746,
   "maintenance": {
     "on": false,
-    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon 💙"
+    "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 23,
-  "versionName": "3.16"
+  "versionCode": 24,
+  "versionName": "3.17"
 }
