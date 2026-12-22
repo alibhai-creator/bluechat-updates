@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.17: Chat text size. Open Profile and tap Chat text size to make message text Small, Default, Large or Extra large - easy to read for everyone. Works in friend chats, groups and Nearby chat.",
+  "notes": "BlueChat 3.18: Unread filter. Tap Unread at the top of Chats to see only chats you have not read yet, with the unread count on the button. Tap All to see every chat again.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797925616746,
+  "updatedAt": 1797927423321,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 24,
-  "versionName": "3.17"
+  "versionCode": 25,
+  "versionName": "3.18"
 }
