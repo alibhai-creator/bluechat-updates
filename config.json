@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.30: Crash fix \u2014 chats and the Family group open safely again, and this update is much smaller so it downloads easily. Voice and video calls included.",
+  "notes": "BlueChat 3.31: Chat opening fixed \u2014 every chat and the Family group open again, even if one part fails. Calls and voice notes included.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797943851417,
+  "updatedAt": 1797944519686,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 37,
-  "versionName": "3.30"
+  "versionCode": 38,
+  "versionName": "3.31"
 }
