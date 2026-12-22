@@ -1,5 +1,5 @@
 {
-  "notes": "BlueChat 3.27: Much smoother and faster \u2014 going back from a chat is instant with no loading, chats open right away, and new WhatsApp-style animations when opening chats, sending messages and switching tabs.",
+  "notes": "BlueChat 3.28: Voice notes fixed with a fresh WhatsApp-style look \u2014 round play button, waveform and time in one line, sender photo, blue mic on heard voices, speed 1x/1.5x/2x on the bubble, locked recording with timer and easy cancel.",
   "apkUrl": "https://github.com/alibhai-creator/bluechat-updates/raw/main/BlueChat.apk",
   "source": "online",
   "appName": "BlueChat",
@@ -15,11 +15,11 @@
     "photo": true,
     "voice": true
   },
-  "updatedAt": 1797940212141,
+  "updatedAt": 1797942213889,
   "maintenance": {
     "on": false,
     "text": "BlueChat is closed for a short time. An update is in progress, we will be back soon \ud83d\udc99"
   },
-  "versionCode": 34,
-  "versionName": "3.27"
+  "versionCode": 35,
+  "versionName": "3.28"
 }
